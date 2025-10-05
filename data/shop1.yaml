@@ -1,0 +1,151 @@
+shop: zoo
+categories:
+  - id: 100
+    name: сухой корм
+  - id: 50
+    name: игрушки
+  - id: 51
+    name: витамины
+  - id: 52
+    name: расческа
+  - id: 53
+goods:
+  - id: 1000
+    category: 100
+    model: GRANDORF
+    name: GRANDORF FRESH GRAIN FREE DOG ADULT MINI DUCK & SWEET POTATO
+    price: 1580
+    price_rrc: 300
+    quantity: 400
+    parameters:
+      "вес": 1
+      "для": взрослых собак
+      "Возраст": от 10 месяцев
+  - id: 1001
+    category: 100
+    model: ROYAL CANIN
+    name: ROYAL CANIN MINI ADULT
+    price: 684
+    price_rrc: 301
+    quantity: 401
+    parameters:
+      "вес": 0.8
+      "для": взрослых собак
+      "Возраст": от 10 месяцев
+  - id: 1002
+    category: 100
+    model: PRO PLAN
+    name: PRO PLAN SENSITIVE DIGESTION
+    price: 2057
+    price_rrc: 302
+    quantity: 402
+    parameters:
+      "вес": 3
+      "для": взрослых собак
+      "Возраст": от 10 месяцев
+  - id: 1003
+    category: 100
+    model: Perfect Fit
+    name: Perfect Fit для мелких и миниатюрных пород с курицей
+    price: 1500
+    price_rrc: 303
+    quantity: 403
+    parameters:
+      "вес": 1.2
+      "для": миниатюрных пород
+      "Возраст": от 10 месяцев
+  - id: 1004
+   category: 100
+    model: ROYAL CANIN
+    name: Royal Canin Mini Puppy
+    price: 1545
+    price_rrc: 304
+    quantity: 404
+    parameters:
+      "вес": 2
+      "для": щенков от 2 до 10 месяцев
+      "Возраст": от 10 месяцев
+  - id: 1005
+    category: 100
+    model: Brit PREMIUM
+    name: RBrit PREMIUM Dog Adult Medium
+    price: 3000
+    price_rrc: 305
+    quantity: 405
+    parameters:
+      "вес": 3
+      "для": миниатюрных пород
+      "Возраст": от 10 месяцев
+  - id: 2000
+    category: 50
+    model: GiGwi
+    name: GiGwi Косточка резиновая
+    price: 500
+    price_rrc: 500
+    quantity: 600
+    parameters:
+      "размер": 15
+  - id: 2001
+    category: 50
+    model: GiGwi
+    name: Игрушка для собак Лисичка с 2 пищалками без набивки
+    price: 490
+    price_rrc: 501
+    quantity: 601
+    parameters:
+      "размер": 10
+  - id: 1006
+    category: 50
+    model: PETSHOP
+    name: PETSHOP Игрушка для животных, шина
+    price: 99
+    price_rrc: 502
+    quantity: 602
+    parameters:
+       "размер": 7
+  - id: 3000
+    category: 5
+    model: Beef natural
+    name: Beef natural Говяжье легкое сублимированное для собак
+    price: 354
+    price_rrc: 700
+    quantity: 800
+    parameters:
+      "размер": 0,1
+
+  - id: 3001
+    category: 5
+    model: Petsmack
+    name: Petsmack лакомства Легкое говяжье
+    price: 252
+    price_rrc: 701
+    quantity: 801
+    parameters:
+      "размер": 0,035
+  - id: 3002
+    category: 5
+    model: FLORIDA
+    name: FLORIDA лакомства Кубики из кролика с клюквой
+    price: 158
+    price_rrc: 702
+    quantity: 802
+    parameters:
+      "размер": 0,050
+  - id: 3003
+    category: 5
+    model: Petsmack
+    name: Petsmack лакомства Морской кальций
+    price: 355
+    price_rrc: 703
+    quantity: 803
+    parameters:
+      "размер": 0,35
+  - id: 3004
+    category: 5
+    model: FLORIDA
+    name: FLORIDA лакомства Рубец с тыквой
+    price: 174
+    price_rrc: 704
+    quantity: 804
+    parameters:
+      "размер": 0,0,80

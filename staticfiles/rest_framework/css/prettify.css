@@ -1,0 +1,30 @@
+.com { color: #131414; }
+.lit { color: #050505; }
+.pun, .opn, .clo { color: #121414; }
+.fun { color: #000000; }
+.str, .atv { color: rgb(3, 3, 3); }
+.kwd, .prettyprint .tag { color: #0f0f11; }
+.typ, .atn, .dec, .var { color: rgb(17, 19, 19); }
+.pln { color: #48484c; }
+
+.prettyprint {
+  padding: 8px;
+  background-color: #09090a;
+  border: 1px solid #000000;
+}
+.prettyprint.linenums {
+  -webkit-box-shadow: inset 38px 0 0 #0b0b0c, inset 40px 0 0 #111113;
+     -moz-box-shadow: inset 38px 0 0 #141416, inset 40px 0 0 #060607;
+          box-shadow: inset 38px 0 0 #0b0b0c, inset 40px 0 0 #0e0e11;
+}
+
+/* Specify class=linenums on a pre to get line numbering */
+ol.linenums {
+  margin: 0 0 0 35px; /* IE indents via margin-left */
+}
+ol.linenums li {
+  padding-left: 8px;
+  color: #0d0d0e;
+  line-height: 10px;
+  text-shadow: 0 3px 0 #0a0909;
+}
